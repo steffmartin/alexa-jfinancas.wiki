@@ -10,7 +10,7 @@
 * Desafios:
   * Como criar uma skill para a Alexa?
   * Como acessar o banco de dados do jFinanças e filtrar informações relevantes?
-  * Como disponibilizar essas informações na AWS, para ser utilizada pela Alexa?
+  * Como enviar essas informações locais para a AWS, para ser utilizada pela Alexa?
 
 # 03/01/2024 - Acessando o banco de dados do jFinanças
 * O jFinanças usa um banco de dados Firebird embarcado (embedded)
@@ -18,3 +18,12 @@
 * O arquivo do banco de dados se encontra na pasta `C:\Users\<username>\AppData\Local\Cenize\jFinanças Pessoal 2015`
 * Utilizando o DBeaver foi possível conectar ao banco de dados
 * Criação das consultas para saldos, contas a receber, contas a pagar, transferências programadas
+
+# 04/01/2024 - Planejamento
+* Será necessário criar uma aplicação local para:
+  * Acessar o banco de dados periodicamente
+  * Efetuar as consultas
+  * Enviar os resultados para a nuvem
+* Será necessário criar uma infraestrutura na AWS para:
+  * Armazenar os resultados (Dynamo ou S3?)
+  * Consultar os resultados através de Skill da Alexa
