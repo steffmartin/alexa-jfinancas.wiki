@@ -27,3 +27,10 @@
 * Será necessário criar uma infraestrutura na AWS para:
   * Armazenar os resultados (Dynamo ou S3?)
   * Consultar os resultados através de Skill da Alexa
+
+#04/01/2024 - Agendamento do script local
+* Um script local será criado para ler o banco de dados e enviar para a AWS
+* Esse script precisa ser executado toda vez que o jFinanças for encerrado
+  * Habilitado a `Auditoria de acompanhamento de processos` no Editor de Política de Grupo Local dentro de `Config. computador / Config. Windows / Config. Segurança / Políticas locais`
+. * No Visualizador de Eventos, em `Logs do Windows / Segurança` é possível filtrar os eventos com `Id. do Evento`4689 (Process Termination), sendo possível saber quando o jFinanças foi fechado.
+  * No Agendador de tarefas, é possível criar uma tarefa baseada no evento acima. Ref: https://www.techtutsonline.com/run-a-script-when-a-program-is-launched-or-closed-in-windows/
