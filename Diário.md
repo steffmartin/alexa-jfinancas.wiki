@@ -52,4 +52,7 @@
 * Conexão somente leitura feita com sucesso
 
 # 08/01/2024 - Testes SQL
-* Consultas para mostrar os saldos das contas usando Specification
+* Consultas para mostrar os saldos das contas usando **Specification**
+  * QueryByExample não atendeu pois não suporta <= dentre outros
+  * QueryDsl não atendeu por problemas de compatibilidade ou configuração com o Kotlin
+  * Specification funcionou adequadamente
