@@ -16,21 +16,42 @@
 * O jFinanças usa um banco de dados Firebird embarcado (embedded)
 * Foi necessário instalar o servidor Firebird 2.5
 * O arquivo do banco de dados se encontra na pasta `C:\Users\<username>\AppData\Local\Cenize\jFinanças Pessoal 2015`
-* Utilizando o DBeaver foi possível conectar ao banco de dados
-* Criação das consultas para saldos, contas a receber, contas a pagar, transferências programadas
+* Utilizando o DBeaver foi possível conectar ao banco de dados com usuário e senha padrão do Firebird
+* Criação das consultas para saldos, contas a receber, contas a pagar, transferências programadas, etc
 
 # 04/01/2024 - Planejamento
 * Será necessário criar uma aplicação local para:
-  * Acessar o banco de dados periodicamente
+  * Acessar o banco de dados sempre que o jFinanças for fechado
   * Efetuar as consultas
   * Enviar os resultados para a nuvem
 * Será necessário criar uma infraestrutura na AWS para:
-  * Armazenar os resultados (Dynamo ou S3?)
+  * Armazenar os resultados
   * Consultar os resultados através de Skill da Alexa
 
-#04/01/2024 - Agendamento do script local
-* Um script local será criado para ler o banco de dados e enviar para a AWS
-* Esse script precisa ser executado toda vez que o jFinanças for encerrado
+#04/01/2024 - Agendamento da execução do app local
+* Um app local será criado para ler o banco de dados e enviar para a AWS
+* Esse app precisa ser executado toda vez que o jFinanças for encerrado
   * Habilitado a `Auditoria de acompanhamento de processos` no Editor de Política de Grupo Local dentro de `Config. computador / Config. Windows / Config. Segurança / Políticas locais`
 . * No Visualizador de Eventos, em `Logs do Windows / Segurança` é possível filtrar os eventos com `Id. do Evento`4689 (Process Termination), sendo possível saber quando o jFinanças foi fechado.
   * No Agendador de tarefas, é possível criar uma tarefa baseada no evento acima. Ref: https://www.techtutsonline.com/run-a-script-when-a-program-is-launched-or-closed-in-windows/
+
+#05/01/2024 - Agendamento concluído e testado
+* Um xml para importar o agendamento foi criado
+
+#06/01/2024 - Aplicação em Kotlin
+* Aplicação em Kotlin com Spring Boot
+* Dependências incomuns necessárias:
+  * jaybird
+  * hibernate-community-dialects
+* Variáveis de ambiente:
+  * JFIN_DBUSER
+  * JFIN_DBPASSWORD
+  * JFIN_DBPATH
+* O application.properties foi trocado pelo application.yaml devido à codificação UTF-8 suportada neste último, necessária para a variável JFIN_DBPATH
+
+#07/01/2024 - Conexão com o banco
+* Criação das entities e repositories
+* Conexão somente leitura feita com sucesso
+
+#08/01/2024 - Testes SQL
+* Consultas para mostrar os saldos das contas usando Specification
