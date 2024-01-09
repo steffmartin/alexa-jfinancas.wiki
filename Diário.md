@@ -28,17 +28,15 @@
   * Armazenar os resultados
   * Consultar os resultados através de Skill da Alexa
 
-#04/01/2024 - Agendamento da execução do app local
+# 05/01/2024 - Agendamento da execução do app local
 * Um app local será criado para ler o banco de dados e enviar para a AWS
 * Esse app precisa ser executado toda vez que o jFinanças for encerrado
   * Habilitado a `Auditoria de acompanhamento de processos` no Editor de Política de Grupo Local dentro de `Config. computador / Config. Windows / Config. Segurança / Políticas locais`
 . * No Visualizador de Eventos, em `Logs do Windows / Segurança` é possível filtrar os eventos com `Id. do Evento`4689 (Process Termination), sendo possível saber quando o jFinanças foi fechado.
   * No Agendador de tarefas, é possível criar uma tarefa baseada no evento acima. Ref: https://www.techtutsonline.com/run-a-script-when-a-program-is-launched-or-closed-in-windows/
+  * Um xml para importar o agendamento foi criado
 
-#05/01/2024 - Agendamento concluído e testado
-* Um xml para importar o agendamento foi criado
-
-#06/01/2024 - Aplicação em Kotlin
+# 06/01/2024 - Aplicação em Kotlin
 * Aplicação em Kotlin com Spring Boot
 * Dependências incomuns necessárias:
   * jaybird
@@ -49,9 +47,9 @@
   * JFIN_DBPATH
 * O application.properties foi trocado pelo application.yaml devido à codificação UTF-8 suportada neste último, necessária para a variável JFIN_DBPATH
 
-#07/01/2024 - Conexão com o banco
+# 07/01/2024 - Conexão com o banco
 * Criação das entities e repositories
 * Conexão somente leitura feita com sucesso
 
-#08/01/2024 - Testes SQL
+# 08/01/2024 - Testes SQL
 * Consultas para mostrar os saldos das contas usando Specification
