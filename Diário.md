@@ -63,3 +63,4 @@
   1. Criar a lambda e o banco de dados
   2. Deploy para a AWS com Terraform e AWS CLI
   3. Link da Skill (developer console) com a Lambda (AWS)
+* Instalação AWS CLI
