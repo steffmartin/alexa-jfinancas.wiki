@@ -56,3 +56,7 @@
   * QueryByExample não atendeu pois não suporta <= dentre outros
   * QueryDsl não atendeu por problemas de compatibilidade ou configuração com o Kotlin
   * Specification funcionou adequadamente
+
+#10/01/2024 - De volta ao planejamento
+* A Skill será criada em uma conta própria da AWS, para ter mais controle dos recursos utilizados
+* Integrar o portal developer com a conta AWS. Ref: https://www.adrianmilne.com/alexa-skill-part-1-create-java-lambda/
