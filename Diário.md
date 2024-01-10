@@ -59,7 +59,7 @@
 
 # 10/01/2024 - De volta ao planejamento
 * A Skill será criada em uma conta própria da AWS, para ter mais controle dos recursos utilizados
-* Integrar o portal developer com a conta AWS. Ref: https://www.adrianmilne.com/alexa-skill-part-1-create-java-lambda/
+* Integrar o developer console com a conta AWS. Ref: https://www.adrianmilne.com/alexa-skill-part-1-create-java-lambda/
   1. Criar a lambda e o banco de dados
   2. Deploy para a AWS com Terraform e AWS CLI
-  3. Link da Skill (developer portal) com a Lambda (AWS)
+  3. Link da Skill (developer console) com a Lambda (AWS)
