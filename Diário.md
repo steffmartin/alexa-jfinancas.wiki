@@ -65,4 +65,4 @@
   3. Link da Skill (developer console) com a Lambda (AWS)
 * Instalação AWS CLI
 * Criação de conta AWS
-* Configuração das credenciais como variáveis de ambiente
+* Configuração das credenciais como variáveis de ambiente AWS_ACCESS_KEY_ID e AWS_SECRET_ACCESS_KEY
