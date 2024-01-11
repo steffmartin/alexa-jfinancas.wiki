@@ -68,3 +68,5 @@
   * Configuração das credenciais como variáveis de ambiente AWS_ACCESS_KEY_ID e AWS_SECRET_ACCESS_KEY
 * Instalação Terraform
   * Adicionado caminho do Terraform à variável PATH
+
+Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
