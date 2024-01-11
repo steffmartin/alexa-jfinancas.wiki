@@ -57,12 +57,13 @@
   * QueryDsl não atendeu por problemas de compatibilidade ou configuração com o Kotlin
   * Specification funcionou adequadamente
 
-# 10/01/2024 - De volta ao planejamento
+# 10/01/2024 - Configurando ambiente e conta
 * A Skill será criada em uma conta própria da AWS, para ter mais controle dos recursos utilizados
 * Integrar o developer console com a conta AWS. Ref: https://www.adrianmilne.com/alexa-skill-part-1-create-java-lambda/
   1. Criar a lambda e o banco de dados
   2. Deploy para a AWS com Terraform e AWS CLI
   3. Link da Skill (developer console) com a Lambda (AWS)
 * Instalação AWS CLI
-* Criação de conta AWS
-* Configuração das credenciais como variáveis de ambiente AWS_ACCESS_KEY_ID e AWS_SECRET_ACCESS_KEY
+  * Criação de conta AWS
+  * Configuração das credenciais como variáveis de ambiente AWS_ACCESS_KEY_ID e AWS_SECRET_ACCESS_KEY
+* Instalação Terraform
