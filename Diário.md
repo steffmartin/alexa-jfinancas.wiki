@@ -67,3 +67,4 @@
   * Criação de conta AWS
   * Configuração das credenciais como variáveis de ambiente AWS_ACCESS_KEY_ID e AWS_SECRET_ACCESS_KEY
 * Instalação Terraform
+  * Adicionado caminho do Terraform à variável PATH
