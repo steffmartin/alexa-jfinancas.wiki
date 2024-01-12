@@ -73,4 +73,5 @@
 * Criação das 2 tabelas, uma para saldo e uma para lançamentos futuros (previsões)
   * AlexaJFinancasSaldo, chave: usuário, ordenação: tipo da conta + nome da conta
   * AlexaJFinancasPrevisoes, chave: usuário, ordenação: vencimento + tipo do lançamento
+
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
