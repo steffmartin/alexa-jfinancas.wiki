@@ -74,4 +74,9 @@
   * AlexaJFinancasSaldo, chave: usuário, ordenação: tipo da conta + nome da conta
   * AlexaJFinancasPrevisoes, chave: usuário, ordenação: vencimento + tipo do lançamento
 
+# 12/01/2024 - Dynamo entities
+* Criação das 2 entities do dynamo
+* Dependência adicionada: SDK Dynamo AWS para Kotlin
+  * A SDK para Kotlin não possui o mapeamento de objeto para tabela, sendo necessário fazer manualmente
+
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
