@@ -79,4 +79,11 @@
 * Dependência adicionada: SDK Dynamo AWS para Kotlin
   * A SDK para Kotlin não possui o mapeamento de objeto para tabela, sendo necessário fazer manualmente
 
+# 14/01/2024 - Coroutines
+* SDK da AWS para Kotlin é 100% assíncrona
+* Criação do repository e testes com coroutines
+
+# 15/01/2024 - Repository Dynamo
+* saveAll, respeitando o limite de 25 para cada batchWrite
+
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
