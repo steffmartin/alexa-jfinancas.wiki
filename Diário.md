@@ -83,7 +83,10 @@
 * SDK da AWS para Kotlin é 100% assíncrona
 * Criação do repository e testes com coroutines
 
-# 15/01/2024 - Repository Dynamo
+# 15/01/2024 - Repository Dynamo - Save
 * saveAll, respeitando o limite de 25 para cada batchWrite
+
+# 17/01/2024 - Repository Dynamo - Delete
+* deletePartition, para apagar todos os registros antes de inserir um novo lote atualizado
 
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
