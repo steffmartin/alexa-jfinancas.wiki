@@ -89,4 +89,7 @@
 # 17/01/2024 - Repository Dynamo - Delete
 * deletePartition, para apagar todos os registros antes de inserir um novo lote atualizado
 
+# 18/01/2024 - View
+* criação de uma notificação visual no sistema para avisar que o processo está rodando
+
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
