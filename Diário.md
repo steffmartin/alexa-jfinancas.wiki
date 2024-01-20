@@ -97,4 +97,7 @@
 * O projeto foi organizado e o tratamento de exceções efetuado
 * Os requisitos foram escritos em TODOs
 
+# 20/01/2024 - Finalização parte desktop
+* Os jobs para atualizar saldo e contas a pagar/receber foram concluídos
+
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
