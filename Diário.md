@@ -92,4 +92,9 @@
 # 18/01/2024 - View
 * criação de uma notificação visual no sistema para avisar que o processo está rodando
 
+# 19/01/2024 - Organização
+* Finalizado todos os testes e aprendizados, hora de refinar os requisitos
+* O projeto foi organizado e o tratamento de exceções efetuado
+* Os requisitos foram escritos em TODOs
+
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
