@@ -100,4 +100,8 @@
 # 20/01/2024 - Finalização parte desktop
 * Os jobs para atualizar saldo e contas a pagar/receber foram concluídos
 
+# 21/01/2024 - Versão 1.0.0 do app desktop
+* Jar: alexa-jfinancas-sync-1.0.0.jar
+* O jar deve rodar silenciosamente, criar script de inicialização através de trigger de evento
+
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
