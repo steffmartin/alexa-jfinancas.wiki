@@ -102,6 +102,9 @@
 
 # 21/01/2024 - Versão 1.0.0 do app desktop
 * Jar: alexa-jfinancas-sync-1.0.0.jar
-* O jar deve rodar silenciosamente, criar script de inicialização através de trigger de evento
+* O jar deve rodar silenciosamente, fiz um script de inicialização através de trigger de evento
+* Há a possibilidade de eliminar a dependência da instalação do servidor Firebird usando o banco de dados 'embedded', exemplo: https://github.com/mrotteveel/jaybird-embedded-example/blob/master/README.MD
+* Provavelmente os arquivos dentro da pasta de instalação do jFinanças já são suficientes para a configuração
+
 
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
