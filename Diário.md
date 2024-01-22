@@ -105,6 +105,7 @@
 * O jar deve rodar silenciosamente, fiz um script de inicialização através de trigger de evento
 * Há a possibilidade de eliminar a dependência da instalação do servidor Firebird usando o banco de dados 'embedded', exemplo: https://github.com/mrotteveel/jaybird-embedded-example/blob/master/README.MD
 * Provavelmente os arquivos dentro da pasta de instalação do jFinanças já são suficientes para a configuração
+* Entretanto não tive sucesso nas tentativas; Outro tutorial: https://firebirdsql.org/rlsnotesh/install2-win32-embed.html
 
 
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
