@@ -126,5 +126,9 @@
 * Obtive o Skill ID para usar na lambda.
   * a primeira coisa foi configurar o ID da skill na aplicação lambda e na infra da lambda
   * depois, o inverso, configurar o arn da lambda na skill (só é possível após deploy da lambda já com o id da skill, pois ao salvar a skill ele confirma se a lambda está autorizada)
+* Na skill, comecei a desenhar o interaction model (json disponivel na pasta assets)
+* Permissões garantidas na skill:
+  * Skills Personalization
+  * PIN Confirmation Optional
 
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
