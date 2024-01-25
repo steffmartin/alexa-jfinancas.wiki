@@ -107,5 +107,13 @@
 * Provavelmente os arquivos dentro da pasta de instalação do jFinanças já são suficientes para a configuração
 * Entretanto não tive sucesso nas tentativas; Outro tutorial: https://firebirdsql.org/rlsnotesh/install2-win32-embed.html
 
+# 24/01/2024 - Lambda
+* Primeiramente não consegui entender como configurar o Spring para o tipo de Lambda que a Skill exige
+* Sites para leitura:
+  * https://howtodoinjava.com/aws/amazon-alexa-custom-skill-tutorial/
+  * https://www.adrianmilne.com/alexa-skill-part-1-create-java-lambda/
+  * https://docs.spring.io/spring-cloud-function/docs/current/reference/html/aws-intro.html
+  * https://medium.com/@cancerian0684/creating-aws-lambda-in-kotlin-using-spring-cloud-function-7da2dbf3ccb4
+  * https://www.zup.com.br/blog/aws-lambda-snapstart
 
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
