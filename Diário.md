@@ -116,4 +116,11 @@
   * https://medium.com/@cancerian0684/creating-aws-lambda-in-kotlin-using-spring-cloud-function-7da2dbf3ccb4
   * https://www.zup.com.br/blog/aws-lambda-snapstart
 
+# 25/01/2024 - Lambda
+* Testando a lambda
+  * Usando evento no formato: https://developer.amazon.com/en-US/docs/alexa/custom-skills/request-and-response-json-reference.html#request-format
+  * Também já tem os formados de eventos da alexa salvos na aws
+* Foi preciso buildar 'fat jar': https://sulangsss.github.io/2018/09/26/Java/Maven/Kotlin-Configuration/
+* Posteriormente é preciso colocar o APPLICATION_ID na lambda (campo event_source_token)
+
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
