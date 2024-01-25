@@ -124,5 +124,7 @@
 # 25/01/2024 - SKill
 * Criação da Skill. Documento com prints para reproduzir a criação.
 * Obtive o Skill ID para usar na lambda.
+  * a primeira coisa foi configurar o ID da skill na aplicação lambda e na infra da lambda
+  * depois, o inverso, configurar o arn da lambda na skill
 
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
