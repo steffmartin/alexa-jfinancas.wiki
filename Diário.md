@@ -130,5 +130,7 @@
 * Permissões garantidas na skill:
   * Skills Personalization
   * PIN Confirmation Optional
+* Teste com sucesso entre skill e lambda
+* Para que haja um diálogo, a lambda precisa responder com 'askSpeech', pois responder com 'tellSpeech' finaliza a sessão.
 
 Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
