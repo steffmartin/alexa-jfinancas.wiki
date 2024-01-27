@@ -133,4 +133,15 @@
 * Teste com sucesso entre skill e lambda
 * Para que haja um diálogo, a lambda precisa responder com 'askSpeech', pois responder com 'tellSpeech' finaliza a sessão.
 
-Obs: criar aplicação/tag https://community.aws/content/2ZIOoN8jzLLuZEG2kwoVK8Ov9BD/revolutionize-your-aws-management-effortlessly-create-myapplications-dashboards-with-terraform-automation
+# 26/01/2024 - Skill SDK 2.0
+* Alterei a versão da sdk alexa para 2.0
+* A nova versão vai permitir o uso do Spring
+* Fiz a alteração da sdk e novos testes
+  * Ainda preciso identificar o perfil do usuário
+* Sites de referência:
+  * https://developer.amazon.com/en-US/docs/alexa/alexa-skills-kit-sdk-for-java/migration-guide.html
+  * https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.0.x/ask-sdk-core/src/com/amazon/ask/dispatcher/request/handler/impl
+* Para usar o Spring:
+  * https://spring.io/projects/spring-cloud-function
+  * https://cloud.spring.io/spring-cloud-static/spring-cloud-function/3.0.1.RELEASE/reference/html/aws.html
+  * https://spring.io/blog/2018/09/11/kotlin-support-in-spring-cloud-function
